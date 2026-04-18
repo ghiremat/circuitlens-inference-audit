@@ -1,0 +1,14 @@
+# circuit-tracer is installed separately in the Dockerfile via:
+#   git clone https://github.com/decoderesearch/circuit-tracer.git && pip install .
+# (v0.4.1 tag; not published on PyPI). Transitive stack for reference: torch,
+# transformer-lens, nnsight, huggingface-hub, safetensors, einops, jaxtyping,
+# fancy-einsum, plotly, pandas, numpy, tqdm, requests.
+
+fastapi>=0.115.0
+uvicorn[standard]>=0.32.0
+openai>=1.0.0
+psycopg2-binary>=2.9.9
+python-dotenv>=1.0.1
+pydantic>=2.7.0
+python-multipart>=0.0.9
+httpx>=0.27.0
